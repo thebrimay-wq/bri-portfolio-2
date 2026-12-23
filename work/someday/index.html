@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Someday — Case Study | Bri May</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/site.css?v=gallery-7" />
+  <meta name="description" content="Bri May led product design for Someday, turning a decade at Financial Finesse and 25+ years of coaching experience across the company into a playable game prototype in one day." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Bri May" />
+  <meta property="og:image" content="https://imbrimay.com/work/someday/images/cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://imbrimay.com/work/someday/images/cover.jpg" />
+  <meta property="og:url" content="https://imbrimay.com/work/someday/" />
+  <link rel="canonical" href="https://imbrimay.com/work/someday/" />
+  <meta property="og:title" content="Someday — Case Study | Bri May" />
+  <meta name="twitter:title" content="Someday — Case Study | Bri May" />
+  <meta property="og:description" content="Bri May led product design for Someday, turning a decade at Financial Finesse and 25+ years of coaching experience across the company into a playable game prototype in one day." />
+  <meta name="twitter:description" content="Bri May led product design for Someday, turning a decade at Financial Finesse and 25+ years of coaching experience across the company into a playable game prototype in one day." />
+  <link rel="stylesheet" href="/styles/someday.css" />
+  <script src="/scripts/embed.js"></script>
+  <script>
+    try { var _t = localStorage.getItem('theme'); if (_t === 'dark' || _t === 'light') document.documentElement.setAttribute('data-theme', _t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <nav id="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Bri May</a>
+      <ul class="nav-links">
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/resume/">Résumé</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="gallery someday">
+    <div class="wrap">
+      <section class="hero opening">
+        <div>
+          <p class="hero-meta"><span>Someday</span><span>Financial Finesse</span><span>2026</span></p>
+          <h1>What if you could play your life twice?</h1>
+          <p class="hero-lead">Our CEO had one idea. Could a game teach financial wellness? I drew on a decade at Financial Finesse to design Someday, a game where you can make a choice, live with it for decades, then rewind.</p>
+          <p class="decision">I built the playable prototype solo in one day with Codex. Our CEO and Chief AI Officer backed my direction for continued development and testing.</p>
+          <a class="btn-primary" href="#coaching">Try the coaching <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="opening-art">
+          <img src="images/welcome.webp" width="780" height="1688" alt="Someday starts today. Players can personalize a life or start immediately with a sample budget." fetchpriority="high">
+          <img src="images/offer.webp" width="780" height="1688" alt="A job offer appears in Maya’s neighborhood. Take a raise with longer hours, keep her job, or compare the futures." fetchpriority="high">
+        </div>
+      </section>
+
+      <dl class="credits">
+        <div><dt>My role</dt><dd>Product design lead &amp; sole builder</dd></div>
+        <div><dt>My scope</dt><dd>Product strategy, coaching, gameplay, UX and art direction</dd></div>
+        <div><dt>Built with</dt><dd>Codex, React and TypeScript</dd></div>
+        <div><dt>Status</dt><dd>Playable prototype in development</dd></div>
+      </dl>
+
+      <section class="section story" id="coaching">
+        <div>
+          <span class="section-n">01 · Product strategy</span>
+          <h2>What would one of our coaches ask?</h2>
+          <p>Employers hire us to help employees make financial decisions. I wanted to bring our coaching into the moment Maya has to decide if a $12,000 raise is worth missing dinner at home.</p>
+          <p>I used four personas from our UX research and a library of skills built from 25+ years of financial coaching to shape the questions, the depth of explanation and the next step.</p>
+          <p>A bank balance can’t tell me what Maya values. I gave her control over the conversation. Try changing her priority.</p>
+          <div class="priorities">
+            <label for="priority">What matters to Maya?</label>
+            <select id="priority" hidden>
+              <option data-src="images/priority-0.webp" data-question="Which costs could change with your work hours?">Peace of mind</option>
+              <option data-src="images/priority-1.webp" data-question="Who would you spend the extra time with, or use the extra pay to help?" selected>Family first</option>
+              <option data-src="images/priority-2.webp" data-question="What would make those hours feel well spent?">Freedom</option>
+              <option data-src="images/priority-3.webp" data-question="Which benefits would change the value of the offer for you?">Build wealth</option>
+            </select>
+            <noscript>Family first</noscript>
+            <blockquote aria-live="polite">Who would you spend the extra time with, or use the extra pay to help?</blockquote>
+          </div>
+        </div>
+        <figure class="single">
+          <img src="images/priority-1.webp" width="780" height="1688" alt="Maya reviews the raise with Family first selected and can save a step to her Journal." loading="lazy">
+          <figcaption><b>One step beyond the game</b>Maya can save a reminder to divide the extra take-home pay by the extra hours, including her commute.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="paycheck">
+        <div class="section-head">
+          <div><span class="section-n">02 · The core interaction</span><h2>A wedding now. A paycheck at 65.</h2></div>
+          <p class="section-lead">In another story, Tess has $600 left each month after taxes and bills. She’s saving for her wedding. How much of her $60,000 salary should she put into her 401(k)? In this game, her employer adds 50¢ per dollar on the first 6% of pay.</p>
+        </div>
+        <div class="paycheck">
+          <div>
+            <fieldset hidden>
+              <legend>Try both contribution rates</legend>
+              <div class="choices">
+                <label><input type="radio" name="rate" value="3" checked>Save 3%</label>
+                <label><input type="radio" name="rate" value="6">Save 6%</label>
+              </div>
+            </fieldset>
+            <div aria-live="polite" aria-atomic="true">
+              <dl class="monthly">
+                <div><dt>Tess saves each month</dt><dd data-value="deposit">$150</dd></div>
+                <div><dt>Her employer adds</dt><dd data-value="match">$75</dd></div>
+                <div><dt>Left for other plans</dt><dd data-value="left">$450</dd></div>
+              </dl>
+              <p class="projection">Estimated monthly income at 65 <strong data-value="income">$4,433</strong></p>
+              <p class="difference" data-value="takeaway">Tess has $150 more each month for her wedding. At 65, she’s $567 short of her $5,000 monthly goal.</p>
+            </div>
+          </div>
+          <div class="retirement">
+            <img data-rate="3" src="images/save-3.webp" width="780" height="1688" alt="At 3%, Tess falls short of her retirement income goal." loading="lazy">
+            <img data-rate="6" src="images/save-6.webp" width="780" height="1688" alt="At 6%, Tess clears her retirement income goal." loading="lazy" hidden>
+          </div>
+        </div>
+        <noscript><p>At 6%, Tess contributes $300, her employer adds $150 and she has $300 left. The game estimates $5,229 a month at age 65.</p></noscript>
+        <details>
+          <summary>Where these estimates come from</summary>
+          <p>These are two recorded runs of the same fictional life. Both start at 25 with $7,200 in cash. Across 53 turns, the contribution rate is the only choice that changes. At 3% the game estimates $4,433 a month in retirement. At 6% it estimates $5,229, a difference of $796.</p>
+          <p>The example uses a 25% tax rate, 5% annual growth after inflation on investments and no interest on cash. The game takes 4% of retirement funds, divides by 12 and adds $2,000 in assumed monthly income from other sources. Figures are rounded in today’s dollars. These are illustrative game results.</p>
+        </details>
+      </section>
+
+      <section class="section" id="concept">
+        <div class="section-head">
+          <div><span class="section-n">03 · My product bet</span><h2>Let players see who they’re saving for.</h2></div>
+          <p class="section-lead">I designed Someday with women ages 25–45 in mind. My starting question was what an ordinary day in their ideal future would look like. For Tess, it was having family close enough to drop by for dinner.</p>
+        </div>
+        <div class="sequence">
+          <figure><img src="images/nursery.webp" width="1200" height="675" loading="lazy" alt="Tess and Ben hold their newborn in the nursery."><figcaption><b>Leo comes home</b>I moved the story into the nursery when Leo was born. From here, Tess can try different leave plans and decide how much to save for Leo’s education.</figcaption></figure>
+          <figure><img src="images/graduation.webp" width="1200" height="675" loading="lazy" alt="Years later, Leo stands beside Tess in a graduation gown."><figcaption><b>Leo gets his first tuition bill</b>The college fund Tess started when he was a baby is still here. She can draw from it and see what’s left for future semesters.</figcaption></figure>
+        </div>
+        <details class="world">
+          <summary>Why I chose one map for the whole story</summary>
+          <div class="map-view">
+            <p>The first build had arrows for switching locations and a map with a different list of places. I kept losing track of where I was. I cut the arrows and made travel between stops visible. Going to work or school takes you across town. Exploring costs no game time, so you can look around without rushing your story.</p>
+            <figure><img src="images/map.webp" width="780" height="1688" loading="lazy" alt="The neighborhood map shows home, work, school, market, airport and a second home."></figure>
+          </div>
+        </details>
+      </section>
+
+      <section class="section story" id="iteration">
+        <div>
+          <span class="section-n">04 · Directing the build</span>
+          <h2>My results screen buried the result.</h2>
+          <p>When a friend has a baby, you can pay for childcare or spend weekends together filling the freezer. The first screen I reviewed led with a level badge, three balances and a progress bar. The same $1,500 difference appeared twice.</p>
+          <p>I cut the duplicate comparison and put the meaning of the weekend first. You can keep playing or open the explanation when you’re ready.</p>
+          <figure class="early">
+            <img src="images/before.webp" width="1200" height="959" alt="Early Level 5 results with progress, balances, two comparisons, a coaching tip and quiz." loading="lazy">
+            <figcaption><b>Before</b>The screenshot I flagged during the build.</figcaption>
+          </figure>
+        </div>
+        <figure class="single"><img src="images/after.webp" width="390" height="844" alt="Cooking together leads with the choice, a short takeaway and a single prominent Continue button." loading="lazy"><figcaption><b>After</b>The same choice replayed in the revised game.</figcaption></figure>
+      </section>
+
+      <section class="section" id="test">
+        <div class="section-head">
+          <div><span class="section-n">05 · Testing my premise</span><h2>What did Tess get for her Fridays?</h2></div>
+          <p class="section-lead">I designed a test for the hardest part of the concept. If a mother gave up income for time with her kids, would she see that time reflected in the life she built? I ran a separate simulation with Tess starting at 30, raising two children.</p>
+        </div>
+        <div class="glance">
+          <div><h3>The fork</h3><p>At 46, Tess could take Fridays off for a 15% pay cut. I used Codex to replay her story, holding the other 44 decisions constant.</p></div>
+          <div><h3>The surprise</h3><p>Projected retirement income differed by $1,065 a month. Both paths ended with 97 happiness points and the exact same family memory.</p></div>
+          <div><h3>The revision</h3><p>I made family traditions change the home, the album and the final scene. An automated test checks that the endings stay distinct.</p></div>
+        </div>
+        <div class="phones phones--two endings">
+          <figure class="phone"><img src="images/supper.webp" width="390" height="844" alt="The Friday dinner ending shows Tess at the table with her family, age 65." loading="lazy"><figcaption><b>Take Fridays off</b>Nora sets an extra plate at dinner. The family cookbook finally has a recipe on its last page.</figcaption></figure>
+          <figure class="phone"><img src="images/pancakes.webp" width="390" height="844" alt="The regular hours ending shows the family making Saturday breakfast." loading="lazy"><figcaption><b>Keep regular hours</b>Nora flips the first pancake on Saturday. After all these years, it still comes out crooked.</figcaption></figure>
+        </div>
+        <p class="note">An automated replay confirmed both endings in the revised prototype. How meaningful they feel to players is the next thing to test.</p>
+      </section>
+
+      <section class="section" id="ai">
+        <div class="section-head">
+          <div><span class="section-n">06 · Designing with AI</span><h2>AI reads the question. The game does the math.</h2></div>
+          <p class="section-lead">I drew a line around AI’s role. It can interpret a question, but the player approves the inputs and the game calculates both outcomes. I kept this calculator separate from the story so people could try their own numbers safely. It also works without AI.</p>
+        </div>
+        <div class="phones">
+          <figure class="phone"><img src="images/ask.webp" width="780" height="1688" alt="What if I stay home for 2 years and save $900 a month on daycare?" loading="lazy"><figcaption><b>Ask in your own words</b>The browser replaces figures typed as digits with placeholders. Other words still go to the model, so the screen asks people to leave out personal details.</figcaption></figure>
+          <figure class="phone"><img src="images/review.webp" width="780" height="1688" alt="Review the two years as 24 months and the reduction in bills as $900 per month." loading="lazy"><figcaption><b>Check the interpretation</b>The model labels each placeholder. The browser restores the amounts, and the player can correct mistakes before continuing.</figcaption></figure>
+          <figure class="phone"><img src="images/forecast.webp" width="780" height="1688" alt="Comparison of the two paths with an editable duration and cost reduction." loading="lazy"><figcaption><b>Change an assumption</b>The same calculation code projects both paths. Try a shorter break or a different monthly amount without touching the saved game.</figcaption></figure>
+        </div>
+        <p class="note">These screens use a sample budget and a simulated model response to demonstrate the review flow.</p>
+      </section>
+
+      <section class="section" id="impact">
+        <div class="section-head">
+          <div><span class="section-n">07 · Outcome</span><h2>We chose to keep building Someday.</h2></div>
+          <p class="section-lead">I’ve worked directly with our CEO since 2016. She and our Chief AI Officer backed the direction I proposed. As we refine the game, I want to test whether practicing a choice here helps someone make sense of their own benefits.</p>
+        </div>
+        <div class="rows">
+          <div class="row"><h3>What I led</h3><p>I chose the audience and the learning goal, designed the world and the rules for replaying it, and decided how coaching and AI would work together. I also set the art direction and reviewed each build against the family stories I wanted people to experience.</p></div>
+          <div class="row"><h3>How I built it in a day</h3><p>I knew which parts of our existing work I could reuse. I brought together our illustrations, financial education materials and app design system, then directed Codex to extend the artwork, implement the mechanics and run simulations. I had a playable build that night and revised the endings the next afternoon.</p></div>
+          <div class="row"><h3>What I’d test first</h3><p>I’d ask first-time players to replay a decision without losing their original story, then explain what changed in their budget and their life. With a fresh paycheck example, can they identify the full employer match and say what they’d have left to spend?</p></div>
+        </div>
+      </section>
+    </div>
+    <dialog id="screen-detail" aria-label="Enlarged game screen">
+      <form method="dialog"><button>Close ×</button></form>
+      <img alt="">
+    </dialog>
+    <div class="bottom-nav">
+      <nav class="wrap" aria-label="Case study navigation">
+        <a href="/work/" class="btn-secondary">← Back to Work</a>
+        <a href="/work/finesse-app/" class="btn-secondary">Next project · Financial Finesse B2C App →</a>
+        <a href="/contact/" class="btn-ghost">Contact ↗</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-left">Bri May</span>
+      <div class="footer-links">
+        <a href="mailto:thebrimay@gmail.com">thebrimay@gmail.com</a>
+        <a href="https://www.linkedin.com/in/brimay" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+      <span class="footer-right">© <span class="footer-year">2026</span> Bri May</span>
+    </div>
+  </footer>
+
+  <script src="/scripts/someday.js"></script>
+  <script src="/scripts/main.js"></script>
+  <script src="/scripts/nav.js"></script>
+  <script>
+    (function () {
+      var nav = document.getElementById('site-nav');
+      window.addEventListener('scroll', function () { nav.classList.toggle('scrolled', window.scrollY > 8); }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
