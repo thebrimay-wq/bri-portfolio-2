@@ -173,7 +173,7 @@ console.log('\n══ 7. HOMEPAGE CHAT: tiles, starters, code exhibit, deep link
   log('copy-link action present', await p.locator('.act-btn[aria-label="Copy link to this answer"]').count() === 1);
   await p.goto(BASE + '/?q=show me her case studies', { waitUntil: 'domcontentloaded' });
   await p.waitForTimeout(8000);
-  log('5 case-study cards in chat', await p.locator('.cs-card').count() === 5);
+  log('6 case-study cards in chat', await p.locator('.cs-card').count() === 6);
   await p.close();
 }
 
