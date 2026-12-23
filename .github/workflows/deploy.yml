@@ -25,23 +25,23 @@ jobs:
 
       - name: Build static site
         run: |
-          mkdir -p _site/images
-          # Copy static site files
-          cp index.html _site/
-          cp CNAME _site/
-          cp favicon.png _site/ 2>/dev/null || true
-          cp apple-touch-icon.png _site/ 2>/dev/null || true
-          # Copy root images first, then public/images on top (clean filenames win)
-          cp -r images/. _site/images/ 2>/dev/null || true
-          cp -r public/images/. _site/images/ 2>/dev/null || true
-          cp -r styles _site/ 2>/dev/null || true
-          cp -r scripts _site/ 2>/dev/null || true
-          cp -r about _site/ 2>/dev/null || true
-          cp -r resume _site/ 2>/dev/null || true
-          cp -r work _site/ 2>/dev/null || true
-          cp -r contact _site/ 2>/dev/null || true
-          cp -r aimee-ai _site/ 2>/dev/null || true
-          cp -r code _site/ 2>/dev/null || true
+          # Pages must use GitHub Actions as its only publishing source.
+          # Stage public pages and assets only, never the repository root.
+          mkdir -p _site/images _site/resume
+          cp index.html CNAME favicon.png apple-touch-icon.png _site/
+          rsync -r --prune-empty-dirs --exclude='.*' --include='*/' \
+            --include='index.html' --include='*.css' --include='*.js' \
+            --include='*.png' --include='*.jpg' --include='*.jpeg' \
+            --include='*.webp' --include='*.svg' --include='*.mp4' \
+            --include='*.woff2' --exclude='*' \
+            about aimee-ai code contact images resume scripts styles work _site/
+          rsync -r --prune-empty-dirs --exclude='.*' --include='*/' \
+            --include='*.png' --include='*.jpg' --include='*.webp' \
+            --include='*.svg' --include='*.mp4' --exclude='*' public/images/ _site/images/
+          # Keep existing public résumé links without publishing drafts or cover letters.
+          cp resume/{ats.html,one-page.html,BriMay_Resume{,_2026,_ATS,_OnePage}.pdf} _site/resume/
+          cp resume/BriMay_Resume.pdf _site/resume/BriMay_Resume_Newest.pdf
+          cp resume/BriMay_Resume.pdf _site/resume/bri-may-resume.pdf
 
       - uses: actions/configure-pages@v5
 

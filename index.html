@@ -571,6 +571,7 @@ function retrieve(query) {
       <ul>
         <li><a href="/work/global-content-studio/">Global Content Studio</a>: the review tool behind
             our content in 25 countries. Bri designed it and built the first version.</li>
+        <li><a href="/work/someday/">Someday</a> lets players try a financial decision and compare two futures.</li>
         <li><a href="/work/hub/">Financial Finesse Hub</a>: our member platform, rebuilt around an AI
             that adapts to each person.</li>
         <li><a href="/work/aimee/">Aimee AI Coach</a>: one AI coach across three products, with a
@@ -1053,6 +1054,9 @@ function retrieve(query) {
           not: ['size team', 'size teams', 'how big', 'team size'],
           text: "Aimee is Financial Finesse's AI financial coach, designed for three places: the Hub, a widget embedded on client sites, and Microsoft Teams. Bri designed the whole front end and coded the prototypes and the component library. Engineering built the Aimee SDK in React and A2UI from those. Then she merged the design-system layer and four components (empty state, conversations, icon, and card shell) into the production SDK herself, from July to August 2026.",
           href: '/work/aimee/', title: 'Aimee AI Coach', label: 'Open the case study →' },
+        { keys: ['someday', 'someday game', 'life simulator', 'financial game', 'financial wellness game', 'financial literacy game', 'game design', 'game', 'games'],
+          text: "Bri led product design and built Someday solo with Codex. The CEO’s brief was a game to teach financial wellness. Drawing on a decade at Financial Finesse, Bri brought four UX research personas and 25+ years of the company’s coaching expertise into the game. She made the same decision play out differently depending on what matters to the player. The prototype was playable in one day. The CEO and Chief AI Officer backed it for further development and testing.",
+          href: '/work/someday/', title: 'Someday', label: 'Try a decision in Someday →' },
         { keys: ['b2c', 'b2c app', 'financial finesse b2c', 'finesse app', 'consumer app', 'money app', 'muse for your money', 'money types', 'money type'],
           text: "The Financial Finesse B2C App is a consumer money app prototype. Aimee, the AI coach, learns how you think about money, prepares the next move, and waits for your yes: nothing moves without your OK. Bri designed and built the whole prototype herself. She had it working two days after the CEO shared her vision, and built the version shown in four days in October 2026, with 376 tests, in React and TypeScript, plus a Cloudflare Worker that connects Aimee to the Claude API. The personas come from years of real conversations between Financial Finesse coaches and members. Leadership loved it, and the company is building the product in this design: Bri keeps adding features to her prototype while an AI engineer builds the production app on Financial Finesse's systems and Aimee.",
           href: '/work/finesse-app/', title: 'Financial Finesse B2C App', label: 'Open the case study →' },
@@ -1165,6 +1169,7 @@ function retrieve(query) {
 
       const CASE_STUDIES = [
         { featured: true, title: 'Global Content Studio', hook: 'I built an AI writing tool. It became the system that helped us go global.', href: '/work/global-content-studio/', swatch: '#EDE6DC', thumb: '/images/gcs-card.webp', tags: ['AI Product', 'Design + Code'], impact: 'The AI content and localization studio whose first version she designed and built herself: 8,118 localized variants across 28 locales in its index (Sep 8, 2026).' },
+        { title: 'Someday', hook: 'What if you could play your life twice?', href: '/work/someday/', swatch: '#F6E9D7', thumb: '/work/someday/images/cover.jpg', tags: ['Product strategy', 'AI prototyping'], impact: 'I led design and built the game solo in one day. Try the coaching and compare two futures.' },
         { title: 'Financial Finesse B2C App', hook: 'A muse for your money', href: '/work/finesse-app/', swatch: '#E3D8CA', thumb: '/images/finesse-card.webp', tags: ['AI Experience', 'Mobile UX'], impact: 'An AI coach that knows you, prepares the next move, and waits for your yes. Designed and built solo.' },
         { title: 'Aimee AI Coach', hook: 'One AI coach, three places to meet her', href: '/work/aimee/', swatch: '#E2E7F0', thumb: '/images/aimee-card.webp', tags: ['AI Experience', 'Design System'], impact: 'One AI coach designed for three surfaces, with production components she merged herself.' },
         { title: 'Financial Finesse Hub', hook: 'The Hub, rebuilt around each member', href: '/work/hub/', swatch: '#EBE8F4', thumb: '/images/hub-card.webp', tags: ['Platform Design', 'UX Strategy'], impact: 'The 2024 redesign she led, from a one-page concept to launch, with an AI that adapts to each member.' },
@@ -1216,7 +1221,7 @@ function retrieve(query) {
         greet: () => ({ text: "Hi! What would you like to know about Bri's work?", block: null, chips: ['casestudies', 'about', 'resume', 'contact'] }),
         thanks: () => ({ text: "Anytime. If you're hiring, her résumé is one click away.", block: null, chips: ['resume', 'contact'] }),
         bye: () => ({ text: "Thanks for stopping by. If anything comes up later, email thebrimay@gmail.com.", block: null, chips: ['resume', 'contact'] }),
-        help: () => ({ text: "Ask me about Bri's work: Global Content Studio, the Financial Finesse B2C App, Aimee, the Hub, or this site. I can also tell you how she works with engineers, what she builds with, what broke in production and how she fixed it, her level, her availability, and how to reach her. If I don't know something, I'll say so and point you to her.", block: null, chips: ['casestudies', 'about', 'resume', 'contact'] }),
+        help: () => ({ text: "Ask me about Bri's work: Global Content Studio, Someday, the Financial Finesse B2C App, Aimee, the Hub, or this site. I can also tell you how she works with engineers, what she builds with, what broke in production and how she fixed it, her level, her availability, and how to reach her. If I don't know something, I'll say so and point you to her.", block: null, chips: ['casestudies', 'about', 'resume', 'contact'] }),
         fallback: () => ({ text: funny(), block: null, chips: ['casestudies', 'about', 'resume', 'contact'] })
       };
 
@@ -1316,7 +1321,7 @@ function retrieve(query) {
       // Each is a full-page link (data-navigate), not a panel preview.
       const HOME_TILES = [
         { href: '/work/global-content-studio/', title: 'Global Content Studio', sub: 'The review tool behind our content in 25 countries. I designed and built v1.', thumb: '/images/gcs-card.webp' },
-        { href: '/work/hub/', title: 'Financial Finesse Hub', sub: 'Our member platform, rebuilt around an AI that adapts to each person.', thumb: '/images/hub-card.webp' },
+        { href: '/work/someday/', title: 'Someday', sub: 'I turned a decade in financial wellness into a game. Designed and built solo in one day.', thumb: '/work/someday/images/cover.jpg' },
         { href: '/work/aimee/', title: 'Aimee AI Coach', sub: 'One AI coach across three products, with a human coach a tap away.', thumb: '/images/aimee-card.webp' },
       ];
 
