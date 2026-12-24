@@ -162,13 +162,19 @@ const REGRESSIONS = [
 // thing, or say plainly that the portfolio does not document it, and link where useful.
 const says = (...needles) => r => needles.every(n => (r.text || '').toLowerCase().includes(n.toLowerCase()));
 const ANSWERS = [
+  { q: 'How has Bri influenced product strategy?', expect: r => says('CEO','35','75 countries')(r) && r.href.endsWith('#turn'), label: 'strategy leads to a staffing decision' },
+  { q: 'What shows Staff-level scope?', expect: r => says('Engineering adopted','assessment')(r) && r.href.endsWith('#changed'), label: 'Staff scope includes adoption' },
+  { q: 'How does she evaluate AI quality?', expect: r => says('75','62','13','accepted')(r) && r.href.endsWith('#pipeline'), label: 'evaluation includes the sample limitation' },
+  { q: 'What has she actually shipped?', expect: r => says('SDK','2026','prototype')(r) && r.href.endsWith('#impact'), label: 'production and prototype distinguished' },
+  { q: 'What is her current title?', expect: says('Lead AI Native Product Designer','June 2026'), label: 'promotion month and title' },
+  { q: 'How many countries?', expect: says('75 countries','awaiting launch'), label: 'localization vs launch' },
   { q: 'What research changed the design?', expect: r => says('UserTesting', '75')(r) && r.href, label: 'research: names the Hub testing Bri ran and the documented fit-check finding' },
   { q: 'Which research finding changed a design decision?', expect: says('UserTesting', '13'), label: 'research paraphrase' },
   { q: 'Tell me about a disagreement with a product manager.', expect: says("doesn't document a specific disagreement", 'approved'), label: 'disagreement: states the limitation, offers the written incident' },
   { q: 'Has she ever pushed back on a PM?', expect: says("doesn't document a specific disagreement"), label: 'disagreement paraphrase (pushback)' },
-  { q: 'How was the 200% engagement increase measured?', expect: says('does not document how', 'internal reporting'), label: 'engagement: says the definition is not published' },
-  { q: 'What does the $12M figure actually measure?', expect: says('what the $12m covers'), label: '$12M: same honesty' },
-  { q: 'How many people actually use Aimee?', expect: says('active-user numbers', 'eligible'), label: 'Aimee usage: usage vs eligibility, missing data acknowledged' },
+  { q: 'How was the 200% engagement increase measured?', expect: says('does not document how', '48 participants'), label: 'engagement: says the definition is not published' },
+  { q: 'What does the $12M figure actually measure?', expect: says('revenue attribution'), label: '$12M: same honesty' },
+  { q: 'How many people actually use Aimee?', expect: says('active-user numbers', 'employers’ size'), label: 'Aimee usage: usage vs eligibility, missing data acknowledged' },
   { q: 'Is Aimee in production?', expect: says('which surfaces are live'), label: 'Aimee deployment: not asserted' },
   { q: 'Show me her strongest case study.', expect: r => says('Global Content Studio')(r) && r.href === '/work/global-content-studio/', label: 'strongest: recommends the Studio with a direct link' },
   { q: "What's her best project?", expect: r => r.href === '/work/global-content-studio/', label: 'strongest paraphrase (best project)' },

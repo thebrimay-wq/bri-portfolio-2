@@ -18,7 +18,7 @@ import { chromium, devices } from 'playwright';
 const BASE = process.argv[2] || 'http://127.0.0.1:8899';
 const EXE = process.argv[3] || process.env.CHROMIUM_PATH || undefined;
 const PAGES = ['/', '/work/', '/about/', '/resume/', '/contact/', '/code/',
-  '/work/global-content-studio/', '/work/finesse-app/', '/work/hub/', '/work/brix/', '/work/aimee/'];
+  '/work/global-content-studio/', '/work/someday/', '/work/finesse-app/', '/work/hub/', '/work/brix/', '/work/aimee/'];
 
 const b = await chromium.launch(EXE ? { executablePath: EXE } : {});
 let pass = 0, fail = 0;
@@ -39,7 +39,7 @@ for (const path of PAGES) {
   await p.goto(BASE + path, { waitUntil: 'load', timeout: 30000 });
   await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await p.waitForTimeout(900);
-  const broken = await p.evaluate(() => [...document.querySelectorAll('img')]
+  const broken = await p.evaluate(() => [...document.querySelectorAll('img[src]')]
     .filter(i => i.complete && i.naturalWidth === 0).map(i => i.getAttribute('src')));
   log(path, bad.length === 0 && broken.length === 0, [...bad, ...broken].join(', ') || 'clean');
   await p.close();
@@ -91,13 +91,13 @@ console.log('\n══ 4. HEAD HYGIENE: title, canonical, img dims, posters');
   for (const path of PAGES) {
     await p.goto(BASE + path, { waitUntil: 'domcontentloaded' });
     await p.waitForTimeout(250);
-    noDim += await p.evaluate(() => [...document.querySelectorAll('img')].filter(i => !i.getAttribute('width')).length);
+    noDim += await p.evaluate(() => [...document.querySelectorAll('img[src]')].filter(i => !i.getAttribute('width') || !i.getAttribute('height')).length);
     if (!await p.evaluate(() => !!document.querySelector('link[rel=canonical]'))) noCanon.push(path);
   }
   log('every rendered <img> declares width/height', noDim === 0, noDim + ' missing');
   log('canonical on every page', noCanon.length === 0, noCanon.join(',') || 'ok');
   await p.goto(BASE + '/', { waitUntil: 'domcontentloaded' });
-  log('homepage title carries the positioning', (await p.title()).includes('AI-Native'), await p.title());
+  log('homepage title carries the positioning', (await p.title()).includes('Lead AI Native Product Designer'), await p.title());
   for (const path of ['/work/hub/', '/work/global-content-studio/', '/work/aimee/']) {
     await p.goto(BASE + path, { waitUntil: 'domcontentloaded' });
     const posters = await p.evaluate(() => [...document.querySelectorAll('video')].map(v => !!v.poster));
@@ -161,9 +161,15 @@ console.log('\n══ 7. HOMEPAGE CHAT: tiles, starters, code exhibit, deep link
   await p.waitForTimeout(600);  log('3 case-study doors, each a full-page link', await p.locator('.home-tile[data-navigate]').count() === 3);
   log('each tile: image, project name, one line', await p.evaluate(() => [...document.querySelectorAll('.home-tile')].every(t => t.querySelector('.home-tile-img img') && t.querySelector('.home-tile-label')?.textContent.trim() && t.querySelector('.home-tile-sub')?.textContent.trim())));
   log('four starter questions in the ask box tray', await p.locator('#tray-chips .chip').count() === 4);
+  await p.getByRole('button', {name:'Review rewrite'}).click();
+  await p.getByRole('button', {name:'Approve edit'}).click();
+  await p.getByRole('button', {name:'Rerun batch'}).click();
+  log('approved copy survives a rerun', (await p.locator('.review-demo mark').innerText()) === 'workplace pension' && (await p.locator('.demo-top span').innerText()) === 'Edit protected');
+  await p.locator('.jump-ask').click();
+  log('Brix opens on demand', await p.locator('#composer-input').isVisible());
   log('no fake thinking indicator', await p.evaluate(() => { document.querySelector('#composer-input').value = 'what is atlas'; document.querySelector('#composer-form').requestSubmit(); return document.querySelectorAll('[data-typing]').length === 0 && document.querySelectorAll('.msg--agent .bubble').length === 1; }));
   log('no lens chips (one audience)', await p.locator('.lens-chip').count() === 0);
-  log('hero: name, title, second line', (await p.locator('.hero-intro .hero-name').count()) === 1 && (await p.locator('.hero-intro .hero-line').textContent()).includes('then I ship the code'));
+  log('headline and role identify Bri and her work', (await p.locator('.hero-name').textContent()).includes('final say') && (await p.locator('.intro-nav').textContent()).includes('Lead AI Native Product Designer'));
   await p.goto(BASE + '/?q=' + encodeURIComponent('does she actually code?'), { waitUntil: 'domcontentloaded' });
   await p.waitForTimeout(8000);
   log('?q= deep link auto-asks', await p.locator('.bubble--user').count() === 1);
@@ -173,7 +179,7 @@ console.log('\n══ 7. HOMEPAGE CHAT: tiles, starters, code exhibit, deep link
   log('copy-link action present', await p.locator('.act-btn[aria-label="Copy link to this answer"]').count() === 1);
   await p.goto(BASE + '/?q=show me her case studies', { waitUntil: 'domcontentloaded' });
   await p.waitForTimeout(8000);
-  log('5 case-study cards in chat', await p.locator('.cs-card').count() === 5);
+  log('6 case-study cards in chat', await p.locator('.cs-card').count() === 6);
   await p.close();
 }
 
@@ -202,13 +208,16 @@ console.log('\n══ 8. CORE FLOWS: panel, dark mode, phone top bar, résumé d
   await m.route('**/*.mp4', r => r.abort());
   await m.goto(BASE + '/', { waitUntil: 'domcontentloaded' });
   await m.waitForTimeout(600);
-  // Phones: the icon rail runs across the top, and the tiles swipe one at a time with dots.
+  // Phones: the icon rail runs across the top, and work stacks vertically.
   log('mobile rail is a visible top bar', await m.evaluate(() => { const r = document.querySelector('#rail').getBoundingClientRect(); return r.top >= -1 && r.width > 300 && r.height < 90; }));
-  log('mobile tiles swipe, with one dot per tile', await m.evaluate(() => { const t = document.querySelector('.home-tiles'); return t.scrollWidth > t.clientWidth + 50 && document.querySelectorAll('.tile-dots button').length === 3; }));
+  log('mobile tiles stack with all projects visible', await m.evaluate(() => {
+    const cards = [...document.querySelectorAll('.home-tile')].map(el => el.getBoundingClientRect());
+    return cards.length === 3 && cards.every((r,i) => r.width > 0 && r.right <= innerWidth && (!i || r.top >= cards[i-1].bottom));
+  }));
   // 2026-10-23: the top bar once covered the full-screen panel's header, so Close couldn't be tapped.
   await m.evaluate(() => { const a = document.createElement('a'); a.href = '/about/'; document.body.appendChild(a); a.click(); a.remove(); });
-  await m.waitForTimeout(900);
-  log('mobile panel Close is tappable', await m.evaluate(() => { const c = document.querySelector('#panel-close'); const r = c.getBoundingClientRect(); const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return !!hit && c.contains(hit); }));
+  await m.locator('.agent-wrap.panel-open #panel-close').tap({timeout:5000});
+  log('mobile panel Close is tappable', await m.locator('#panel').getAttribute('aria-hidden') === 'true');
   await m.close();
   const d = await b.newPage({ acceptDownloads: true });
   await d.route('**fonts.g**', r => r.abort());

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Bri May: Senior AI-Native Product Designer who ships in code. I design the product, then I ship the code. Ask about her work, or open a case study: Global Content Studio, the Financial Finesse B2C App, and Aimee." />
-  <title>Bri May: Senior AI-Native Product Designer who ships in code.</title>
+  <meta name="description" content="Bri May | Lead AI Native Product Designer I design and build AI products that give people the final say. Explore Global Content Studio, Someday and Aimee." />
+  <title>Bri May | Lead AI Native Product Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
@@ -64,10 +64,10 @@ function retrieve(query) {
   <meta name="twitter:image" content="https://imbrimay.com/images/og-cover.png" />
   <meta property="og:url" content="https://imbrimay.com/" />
   <link rel="canonical" href="https://imbrimay.com/" />
-  <meta property="og:title" content="Bri May: Senior AI-Native Product Designer who ships in code." />
-  <meta name="twitter:title" content="Bri May: Senior AI-Native Product Designer who ships in code." />
-  <meta property="og:description" content="Bri May, Senior AI-Native Product Designer. I design the product, then I ship the code. Ask about her work, or open a case study." />
-  <meta name="twitter:description" content="Bri May, Senior AI-Native Product Designer. I design the product, then I ship the code. Ask about her work, or open a case study." />
+  <meta property="og:title" content="Bri May | Lead AI Native Product Designer" />
+  <meta name="twitter:title" content="Bri May | Lead AI Native Product Designer" />
+  <meta property="og:description" content="Bri May, Lead AI Native Product Designer. I design and build AI products that give people the final say." />
+  <meta name="twitter:description" content="Bri May, Lead AI Native Product Designer. I design and build AI products that give people the final say." />
 
   <style>
 
@@ -552,6 +552,8 @@ function retrieve(query) {
       .agent-wrap, .panel { transition: none; }
     }
   </style>
+  <link rel="stylesheet" href="/styles/decisions.css">
+  <script defer src="/scripts/decisions.js"></script>
 </head>
 <body class="first-run">
   <a class="skip-link" href="#composer-input">Skip to chat</a>
@@ -562,15 +564,15 @@ function retrieve(query) {
     <style>.app, #field, .skip-link { display: none !important; }</style>
     <div class="noscript-page">
       <h1>Bri May</h1>
-      <p>Senior AI-Native Product Designer<br>I design the product, then I ship the code.</p>
-      <p>When I joined Financial Finesse, it had a logo, a brand guide and great coaches. Every product it ships today, I designed. I work directly with our CEO and turn her ideas into working prototypes in a day or two.</p>
-      <p><a href="https://github.com/thebrimay-wq/bri-portfolio-2">View the code</a> ·
+      <p>Lead AI Native Product Designer<br>I design and build AI products that give people the final say.</p>
+      <p>I built Global Content Studio, the prototype that helped start Financial Finesse’s international rollout. We hired 35 coaches and localizers and adapted content for 75 countries.</p>
+      <p><a href="/code/#engine">View the code</a> ·
          <a href="/work/global-content-studio/">Global Content Studio</a> ·
          <a href="/resume/BriMay_Resume.pdf">Résumé (PDF)</a></p>
       <h2>Selected work</h2>
       <ul>
         <li><a href="/work/global-content-studio/">Global Content Studio</a>: the review tool behind
-            our content in 25 countries. Bri designed it and built the first version.</li>
+            our content localized for 75 countries. Bri designed it and built the first version.</li>
         <li><a href="/work/someday/">Someday</a> lets players try a financial decision and compare two futures.</li>
         <li><a href="/work/hub/">Financial Finesse Hub</a>: our member platform, rebuilt around an AI
             that adapts to each person.</li>
@@ -579,7 +581,7 @@ function retrieve(query) {
         <li><a href="/work/finesse-app/">Financial Finesse B2C App</a>: an AI money coach that gets the
             next move ready and waits for your yes.</li>
         <li><a href="/work/brix/">Brix, this site</a>: a portfolio you can ask questions, with an
-            answer engine that runs in your browser. Source on GitHub.</li>
+            answer engine that runs in your browser. Inspect a code sample on the Code page.</li>
       </ul>
       <h2>More</h2>
       <ul>
@@ -627,12 +629,20 @@ function retrieve(query) {
       <div class="chat-scroll" id="chat-scroll">
         <div class="chat-inner">
           <div class="empty-state" id="empty-state">
-            <div class="hero-intro">
-              <h1 class="hero-name">Hi, I’m Bri May.</h1>
-              <p class="hero-line">Senior AI-Native Product Designer.<br> I design the product, then I ship the code.</p>
-              <p class="hero-note">When I joined Financial Finesse, it had a logo, a brand guide and great coaches. Every product it ships today, I designed. I work directly with our CEO and turn her ideas into working prototypes in a day or two.</p>
+            <header class="intro-nav">
+              <div><strong>Bri May</strong> <span>Lead AI Native Product Designer</span></div>
+              <nav aria-label="Quick links"><a href="/work/" data-navigate>Work</a><a href="/resume/BriMay_Resume.pdf" target="_blank" rel="noopener" data-navigate>Résumé PDF ↗</a><a href="/contact/" data-navigate>Contact</a><a href="#composer-input" class="jump-ask">Ask Brix ↓</a></nav>
+            </header>
+            <div class="showcase">
+              <div class="hero-intro">
+                <h1 class="hero-name">I design and build AI products that give people the final say.</h1>
+                <p class="hero-note">I built the prototype that helped Financial Finesse go global. We hired 35 coaches and localizers and adapted content for 75 countries. Local experts approve each article before publication.</p>
+              </div>
+              <section class="review-demo" aria-label="Try a UK article review"></section>
             </div>
+            <div class="work-top"><h2>Selected work</h2><a href="/work/" data-navigate>All work ↗</a></div>
             <div id="starter-mount"></div>
+            <a href="/work/finesse-app/" class="more-project" data-navigate><img src="/images/finesse-card.webp" alt="" width="92" height="58"><span><b>Financial Finesse B2C App</b> What happens before an AI agent can change your insurance?</span><span aria-hidden="true">↗</span></a>
           </div>
           <div class="thread" id="thread" role="log" aria-live="off" aria-label="Conversation"></div>
           <!-- Streaming mutates the thread ~90x per answer; announcing each one floods a
@@ -644,6 +654,7 @@ function retrieve(query) {
 
       <div class="composer-bar">
         <div class="composer-inner">
+          <button type="button" class="ask-toggle" aria-controls="composer-form" aria-expanded="false">Ask Brix about my work <span>+</span></button>
           <form class="composer-form" id="composer-form" autocomplete="off">
             <div class="composer-field">
               <svg class="ask-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3c.6 4.4 2.9 6.7 7.3 7.3-4.4.6-6.7 2.9-7.3 7.3-.6-4.4-2.9-6.7-7.3-7.3C8.1 9.7 10.4 7.4 11 3z"/><path d="M18.5 14.5c.3 1.9 1.3 2.9 3.2 3.2-1.9.3-2.9 1.3-3.2 3.2-.3-1.9-1.3-2.9-3.2-3.2 1.9-.3 2.9-1.3 3.2-3.2z"/></svg>
@@ -692,10 +703,18 @@ function retrieve(query) {
   <script>
     // Skip link → put focus in the composer, not just scroll to it.
     (function skipToChat() {
-      var link = document.querySelector('.skip-link');
+      var links = document.querySelectorAll('.skip-link,.jump-ask');
       var box = document.getElementById('composer-input');
-      if (!link || !box) return;
-      link.addEventListener('click', function (e) { e.preventDefault(); box.focus(); });
+      var pane = document.getElementById('chat-pane');
+      var toggle = document.querySelector('.ask-toggle');
+      function expand(open) {
+        pane.classList.toggle('asking', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.querySelector('span').textContent = open ? '−' : '+';
+        if (open) { box.focus(); box.closest('.composer-inner').scrollIntoView({block:'end'}); }
+      }
+      toggle.addEventListener('click', function(){expand(!pane.classList.contains('asking'));});
+      links.forEach(link => link.addEventListener('click', function (e) { e.preventDefault(); expand(true); }));
     })();
 
     // ── The listening field ──────────────────────────────────
@@ -939,6 +958,18 @@ function retrieve(query) {
       // href/label add an "open the case study" link. Edit here to change what
       // Brix knows. Anything not covered gets a funny redirect back to Bri.
       const KB = [
+        { keys: ['product strategy','strategy','strategy and influence','influence strategy','shape strategy','strategy example','product direction','roadmap','business decision','international expansion','strategic decision','strategic impact','influenced strategy'],
+          text: "Financial Finesse’s CEO wanted to go international, but the work looked infeasible. Bri proposed adapting the existing library and built a working prototype. The company started the rollout and hired 35 international coaches and localizers. By December 2026 content had been localized for 75 countries. Some launches are pending.",
+          href: '/work/global-content-studio/#turn', title: 'Global Content Studio', label: 'See what changed →' },
+        { keys: ['staff scope','staff-level scope','staff level scope','staff-level','staff level','staff designer','staff impact','staff product designer','staff caliber','at staff','staff designer scope','influence across teams','cross team','cross-team','other teams','adopted her','influence beyond'],
+          text: "Bri’s Studio prototype changed what the company could take on. Engineering adopted her review workflow and extended the pipeline beyond articles to Aimee and the financial wellness assessment. Bri refined the eight stages, integrated the console into the CMS and worked with local experts on recurring errors.",
+          href: '/work/global-content-studio/#changed', title: 'Global Content Studio', label: 'See what engineering adopted →' },
+        { keys: ['ai evaluation','ai eval','evaluation of ai','assess ai','evaluate generative ai','ai quality','evaluating ai','evaluate ai','evaluates ai','ai evals','evaluate model','model quality','quality of ai','test ai','testing ai','evaluate the ai','evaluate output','measure ai','hallucinations','evaluations'],
+          text: "Of 75 UK articles held back by the Studio, 62 lacked a useful local equivalent. The team rewrote the other 13 for UK readers. That sample only covers held articles. It cannot tell us what slipped through among accepted drafts. A separate verification pass, link checks and human review help catch mistakes before release.",
+          href: '/work/global-content-studio/#pipeline', title: 'Global Content Studio', label: 'Read the UK evaluation →' },
+        { keys: ['shipped work','what shipped','what has she shipped','what has bri shipped','actually shipped','did she ship','has she shipped','what did bri ship','recently shipped','shipped recently','what have you shipped','what has she built','what is live','shipped to production'],
+          text: "Bri built Global Content Studio’s first version and integrated review into the CMS. By December 2026 the team had localized content for 75 countries, with some launches pending. She merged tokens and four components into the Aimee SDK in July and August 2026. Someday is a playable prototype backed for further development and testing.",
+          href: '/work/global-content-studio/#impact', title: 'Global Content Studio', label: 'See the rollout →' },
         // ── Recruiter-screen questions. These sit first so a specific match
         //    outranks the broader "experience"/"skills" entries below. ──
         { keys: ['salary', 'compensation', 'comp', 'how much', 'total comp', 'tc', 'ote', 'equity', 'pay', 'rate', 'how much does she cost', 'how much does she', 'expectations', 'comp range', 'budget'],
@@ -958,24 +989,25 @@ function retrieve(query) {
           text: "On the Hub redesign, she ran five rounds of UserTesting herself with 48 people at different stages, and changed the design in the same sprints. She also meets weekly with the 35 localizers who use Global Content Studio, and their feedback shapes the pipeline. The B2C App's personas came from years of coach and member conversations.\n\nA data finding changed Global Content Studio too. The fit check dropped 75 UK articles. On a second look, 13 had a real UK equivalent and got rewritten as UK-native pieces. The other 62 couldn't honestly exist there (26 were about the US healthcare system). That's why the gate has three outcomes: keep, rewrite, or drop.",
           href: '/work/hub/#research', title: 'Financial Finesse Hub', label: 'Read the Hub research →' },
         { keys: ['internal tool', 'internal tools', 'internal tooling', 'admin', 'admin panel', 'admin panels', 'admin dashboard', 'admin tools', 'dashboard', 'dashboards', 'ops tool', 'ops tools', 'operations', 'operations team', 'operations teams', 'ops team', 'back office', 'back-office', 'enterprise tools', 'data-heavy', 'data heavy', 'complex workflow', 'complex workflows', 'workflow tool', 'workflow tools', 'review console', 'console', 'cms', 'tooling'],
-          text: "Yes. Global Content Studio's review console is an internal tool. 35 localizers in 26 countries work through AI drafts, act on flags inside the text, and approve, while only a publisher can release. She's their main contact and meets with them every week, and their feedback is how she tunes the pipeline. She designed it, built the first version, and designed and built the review screens inside the company's CMS.",
+          text: "Yes. Global Content Studio's review console is an internal tool. The 35 international coaches and localizers review AI drafts, act on flags inside the text, and approve, while only a publisher can release. She's their main contact and meets with them every week, and their feedback is how she tunes the pipeline. She designed it, built the first version, and designed and built the review screens inside the company's CMS.",
           href: '/work/global-content-studio/#review-console', title: 'Global Content Studio', label: 'See the review console →' },
         { keys: ['design system', 'design systems', 'figma', 'tokens', 'design tokens', 'component library', 'ui kit', 'style guide', 'pattern library'],
           text: "She built Financial Finesse's design systems from scratch, and she works in Figma and in code. For Aimee she wrote the design-system spec, built the component library in code, and merged Aimee's design tokens and four components into the production SDK herself.",
           href: '/work/aimee/', title: 'Aimee AI Coach', label: 'See the Aimee system →' },
         { keys: ['career story', 'her story', 'journey', 'why one company', 'one company', 'same company', 'ten years at', '10 years at', 'so long at', 'why stay', 'why has she stayed', 'stayed', 'stay so long', 'loyal', 'loyalty', 'how did she grow', 'promoted', 'promotion', 'promotions'],
-          text: "She joined when Financial Finesse had a logo and a brand guide and no product. She designed every product it ships today, moving from brand to product design to AI, working directly with the CEO and the dev team.",
+          text: "Bri joined Financial Finesse in 2016. She went from graphic design to leading product design, then initiated Global Content Studio. Her prototype helped kick off international expansion. In June 2026 she was promoted to Lead AI Native Product Designer on the AI team.",
           href: '/resume/', title: 'Résumé', label: 'See the résumé →' },
         { keys: ['manage', 'managed', 'mentor', 'mentored', 'lead a team', 'led a team', 'leadership', 'reports', 'direct reports', 'size team', 'team size', 'how big', 'ai team', 'ai champion', 'champion', 'teach', 'train others', 'evangelist'],
           // TODO(bri): lead with the AI Champion numbers (facts.md §10) once they exist.
-          text: "Bri leads through craft and standards. As Lead Product Designer and Product Creative Director, she set the design standards and the quality bar, and guided other designers. She's on the company's AI team and mentors colleagues on building with AI. She hasn't been a people manager by title." },
+          text: "Bri led the design of Global Content Studio and worked with engineers to carry its review rules into the company platform. She meets weekly with localizers and uses their feedback to improve the pipeline. Her leadership is as an individual contributor." },
         { keys: ['accessibility', 'a11y', 'wcag', 'screen reader', 'accessible', 'aria', 'contrast'],
           text: "She builds it in from the start. Her React components are accessible and tokenized: semantic markup, full keyboard support, visible focus, WCAG AA contrast set in the design tokens, and reduced motion respected. This site meets the same bar, with AA colors in light and dark mode, a skip link, and chat answers that a screen reader announces once." },
         { keys: ['disagreement', 'disagree', 'disagreed', 'disagreement with', 'conflict', 'pushback', 'push back', 'pushed back', 'push back on', 'argued', 'argument', 'convince', 'convinced', 'difficult conversation', 'hard conversation', 'said no'],
           text: "The portfolio doesn't document a specific disagreement with a PM or an engineer, so I won't invent one. The closest thing written down: on Global Content Studio, a batch run overwrote articles a localizer had already approved. Bri settled the policy in code, so approved articles get skipped unless a run asks otherwise, and nobody has to argue it case by case. For the real stories, ask her.",
           href: '/work/global-content-studio/#what-broke', title: 'Global Content Studio', label: 'Read the overwrite incident →' },
         { keys: ['collaborate', 'collaboration', 'work with engineers', 'engineers', 'engineering team', 'work with engineering', 'work with pms', 'work with product', 'work with data', 'cross functional', 'cross-functional', 'pm', 'pms', 'product manager', 'product managers', 'data scientist', 'data scientists', 'data science', 'ml engineer', 'researchers'],
-          text: "Bri works inside engineering. She writes components and merges them herself: the token layer and four components in the Aimee SDK, the review screens in the company's admin platform, and the review API and console on its Python pipeline platform. When engineering owns the build, they work from her coded prototypes and spec, and she reviews the result against them. She's led cross-functional work with engineers and stakeholders from concept to launch." },
+          text: "Bri works with engineering in the same codebase. For Aimee, she supplied working prototypes and the spec, and engineers built the SDK. During review, she caught a build that made the member’s words smaller than the AI’s answer. She made equal text size a rule in the spec and merged the tokens and four components herself.",
+          href: '/work/aimee/#collab', title: 'Aimee AI Coach', label: 'See the design review →' },
         { keys: ['0 to 1', '0-1', 'zero to one', 'greenfield', 'from scratch', 'new product', 'ambiguity', 'ambiguous', 'undefined'],
           text: "Nobody asked for Global Content Studio. Bri saw the gap, defined the product, and built the first version herself (493 of its 524 commits), reaching launch QA four weeks after her first commit. She owns the product direction and the system standards, from Figma tokens to shipped, accessible UI." },
         { keys: ['typescript', 'javascript', 'js', 'ts', 'css', 'html', 'react', 'next', 'lit', 'tailwind', 'vite', 'framer', 'framer motion', 'node', 'code stack', 'build with', 'built with', 'cloudflare', 'vercel', 'azure', 'deploy', 'deployment', 'work with api', 'with apis', 'apis', 'api integration', 'what does she code', 'languages', 'performance', 'core web vitals', 'page speed', 'optimi'],
@@ -983,9 +1015,9 @@ function retrieve(query) {
         { keys: ['weakness', 'weaknesses', 'not good at', 'bad at', 'worst', 'gaps', 'gap', 'downside', 'limitations', 'hardest', 'struggle'],
           text: "Her depth is in one industry: ten years in financial wellness at Financial Finesse, so she knows that domain cold rather than arriving with a résumé spread across many. She hasn't managed people by title. She leads through craft, standards, and mentoring instead. What you get is someone with real domain knowledge who can design and ship a product on her own." },
         { keys: ['why leaving', 'why is she leaving', 'leave', 'why now', 'why us', 'looking for', 'next role', 'next job', 'dream job', 'ideal role', 'ideal company', 'what does she want', 'what she wants', 'motivation', 'seeking'],
-          text: "She's been at Financial Finesse for ten years, growing from graphic design to Lead Product Designer to Senior AI-Native Product Designer on the AI team. Now she wants a team that takes AI products seriously, where designing the product and shipping the code are one job." },
+          text: "She's been at Financial Finesse for ten years, growing from graphic design to Lead Product Designer to Lead AI Native Product Designer on the AI team. Now she wants a team that takes AI products seriously, where designing the product and shipping the code are one job." },
         { keys: ['level', 'senior or staff', 'staff', 'principal', 'seniority', 'title', 'what level'],
-          text: "Senior AI-Native Product Designer, on Financial Finesse's AI team. She's looking at roles with that title at the senior-to-staff level, and at Design Engineer roles where designing the product and shipping the code are the job." },
+          text: "Bri was promoted to Lead AI Native Product Designer on Financial Finesse’s AI team in June 2026. She’s looking for remote Senior and Staff Product Designer roles focused on AI." },
         { keys: ['relocat', 'remote', 'fully remote', 'remote work', 'work remotely', 'remote only', 'remote role', 'onsite', 'on-site', 'in office', 'in-office', 'in person', 'hybrid', 'where would she work', 'commute', 'willing to move', 'return to office', 'rto'],
           text: "Bri lives in **Pleasanton, CA** (Pacific time) and works remotely today. She's open to remote roles. If a job needs relocation or regular days in an office, ask her directly." },
         { keys: ['start date', 'when can she start', 'can she start', 'quickly can she', 'soon can she', 'notice period', 'how soon', 'timeline to start', 'availab', 'availability'],
@@ -998,7 +1030,7 @@ function retrieve(query) {
         { keys: ['mobile', 'mobile design', 'ios', 'android', 'responsive', 'app design', 'native app', 'swift'],
           text: "She designs responsive products that work across surfaces, and she doesn't build native iOS or Android apps. Aimee is designed for three surfaces from one system: the Hub, a widget embedded on client sites, and Microsoft Teams. Everything she builds works down to phone widths. She doesn't write Swift or Kotlin." },
         { keys: ['measure success', 'metrics', 'kpi', 'kpis', 'analytics', 'data driven', 'data-driven', 'a/b', 'ab test', 'experiment', 'experiments', 'how do you know', 'success', 'outcome', 'track'],
-          text: "She measures behavior and business results. The numbers with a source behind them: Global Content Studio's index held 8,118 localized variants across 28 locales on Sep 8, 2026, 3,512 of them from one four-day run, and the code had 221 tests (September 2026). Internal reporting credited the Hub redesign she led with a 200% rise in engagement; the site doesn't publish how that was defined. She also brought in research and usability testing, so the team could measure results instead of guessing." },
+          text: "Bri separates production volume from user outcomes. One four-day Studio run produced 3,512 localized variants. She’d also measure revision time and quality before drawing conclusions about efficiency. On the Hub, she ran five rounds of testing with 48 people." },
         { keys: ['big tech', 'faang', 'google', 'apple', 'amazon', 'netflix', 'microsoft', 'startup', 'startups', 'company size', 'enterprise', 'agency', 'worked where'],
           text: "Her product career is at **Financial Finesse**, a B2B2C financial wellness company. Financial Finesse's customers include the Federal Reserve, Meta, the NFL, and JPMorgan Chase, and together they employ 1M+ people who can use the platform she designs for. Before that, she did branding and websites for 50+ companies at CKC Communications. She hasn't worked in big tech yet. That's the move she's making now." },
         { keys: ['tests', 'testing', 'unit test', 'qa', 'code quality', 'ci', 'write tests'],
@@ -1011,8 +1043,8 @@ function retrieve(query) {
         { keys: ['show me the code', 'github', 'git hub', 'repo', 'repository', 'source code', 'open source', 'code sample', 'code samples', 'see her code', 'her code', 'some code', 'show me code', 'show code', 'look at her code', 'read her code'],
           not: ['case study', 'case studies'],
           code: true,
-          text: "Yes. This site's code is public. The engine answering you lives in index.html, and the screening-question probe and browser audit live in the repo under .claude/skills/portfolio-review/. Global Content Studio and Aimee are Financial Finesse's private code, so their case studies show the architecture and the pipeline instead.",
-          block: '<div class="link-row"><a class="link-btn link-btn--primary" href="https://github.com/thebrimay-wq/bri-portfolio-2" target="_blank" rel="noopener noreferrer">Open the repo on GitHub ↗</a><a class="link-btn link-btn--secondary" href="/work/brix/" data-panel-title="Brix — This Site">How this site works →</a></div>' },
+          text: "You can inspect the JavaScript that powers Brix and try the article review on the homepage. The employer’s code stays private.",
+          block: '<div class="link-row"><a class="link-btn link-btn--primary" href="/code/#engine" target="_blank" rel="noopener noreferrer">Read the matching function ↗</a><a class="link-btn link-btn--secondary" href="/work/brix/" data-panel-title="Brix — This Site">How this site works →</a></div>' },
         { keys: ['what broke', 'broke and how', 'broke and what', 'broke', 'broken', 'went wrong', 'failure', 'failures', 'failed', 'mistake', 'mistakes', 'incident', 'bug', 'bugs', 'outage', 'what failed'],
           text: "Every problem she hit became a feature. These are the ones from Global Content Studio, each with the fix she shipped.\n\n**Translated articles kept English titles.** An audit of live data found 5,455 articles with English titles and URLs. She made the title a checked output of the pipeline and added the source and translated titles side by side in the review screen.\n\n**US-only links slipped through.** Translated articles still linked to US-only benefits like HSAs and 401(k)s. She added a separate verify pass that rejects those articles and redoes them, plus a link check that fixes or removes the link and rewrites the sentence around it.\n\n**Parallel workers disagreed.** Five workers each wrote their own version of a market's style guide. She added a lock so one writes it and the rest share it, with tests, and later versioned the guides.\n\n**Jobs could hang with no warning.** Now a bad model response fails the job and shows a Retry button.\n\n**A batch overwrote a localizer's approved work.** She made approved articles off-limits by default. Re-running one takes an explicit choice.\n\nAt scale, she wrote four more problems (lost edits, flags nobody could act on, no record of who approved what, and slow loading) into the plan for version two, and that version fixed each one.",
           href: '/work/global-content-studio/#what-broke', title: 'Global Content Studio', label: 'Read what broke and what changed →' },
@@ -1033,22 +1065,22 @@ function retrieve(query) {
           href: '/work/global-content-studio/#what-broke', title: 'Global Content Studio', label: 'Read what changed →' },
         { keys: ['strongest', 'strongest case study', 'best case study', 'strongest project', 'best project', 'strongest work', 'best work', 'where should i start', 'start with', 'which case study', 'which project', 'most impressive', 'flagship', 'top project', 'one project', 'time for one', 'first case study'],
           not: ['start date', 'when can she start'],
-          text: "Start with **Global Content Studio**. She owned all of it: the problem, the product decisions, the code, and what happened in production. It's an AI content and localization studio she designed and built the first version of herself. Its index held 8,118 localized variants across 28 locales (September 2026), and the case study shows what broke at scale and how the next version fixed it.\n\nAfter that, read Aimee for design systems and teamwork, and the Hub for product judgment at a bigger scale.",
+          text: "Start with **Global Content Studio**. Bri’s prototype helped kick off international expansion. She built the first version, worked with engineering to integrate the workflow, and changed how approved edits survive batch reruns. The company has localized content for 75 countries, with some launches pending.",
           href: '/work/global-content-studio/', title: 'Global Content Studio', label: 'Open Global Content Studio →' },
         { keys: ['who is', "who's bri", 'about bri', 'what does she do', 'what does bri do', 'what do you do', 'overview', 'summary', 'elevator', 'introduce'],
           not: ['for fun', 'outside work', 'hobb'],
-          text: "Bri May is a Senior AI-Native Product Designer on the AI team at Financial Finesse. She designs the product, then ships the code. This year she built the first version of Global Content Studio herself (TypeScript, Lit, a Cloudflare Worker, the Anthropic API) and merged production code into the Aimee SDK and the company's admin platform. Before that, she led the 2024 Hub redesign. She has about ten years in product." },
+          text: "Bri May is a Lead AI Native Product Designer on the AI team at Financial Finesse. She designs the product, then ships the code. This year she built the first version of Global Content Studio herself (TypeScript, Lit, a Cloudflare Worker, the Anthropic API) and merged production code into the Aimee SDK and the company's admin platform. Before that, she led the 2024 Hub redesign. She has about ten years in product." },
         { keys: ['design engineer', 'do you code', 'does she code', 'can she code', 'she code', 'actually code', 'really code', 'write code', 'writes code', 'ship code', 'ships code', 'can code', 'coding', 'build it', 'build this', 'built this', 'builds', 'chatbot', 'engineering', 'react', 'front-end', 'front end', 'frontend', 'developer', 'technical', 'hands on', 'hands-on'],
           code: true,
-          block: '<div class="link-row"><a class="link-btn link-btn--primary" href="https://github.com/thebrimay-wq/bri-portfolio-2" target="_blank" rel="noopener noreferrer">Open the source on GitHub ↗</a><a class="link-btn link-btn--secondary" href="/code/" data-panel-title="Code">What is public →</a></div>',
-          text: "Yes. Her title is Senior AI-Native Product Designer, and shipping the code is half the job. She built the first version of Global Content Studio herself (TypeScript, Lit, a Cloudflare Worker, the Anthropic API, 221 tests in September 2026). She also merged the token layer and four components into the production Aimee SDK, and built review screens in the company's admin platform and the review API on its Python pipeline platform. Below is a piece of the engine answering you right now. The full source is on GitHub." },
+          block: '<div class="link-row"><a class="link-btn link-btn--primary" href="/code/#engine" target="_blank" rel="noopener noreferrer">Read the matching function ↗</a><a class="link-btn link-btn--secondary" href="/code/" data-panel-title="Code">What is public →</a></div>',
+          text: "Yes. Her title is Lead AI Native Product Designer, and shipping the code is half the job. She built the first version of Global Content Studio herself (TypeScript, Lit, a Cloudflare Worker, the Anthropic API, 221 tests in September 2026). She also merged the token layer and four components into the production Aimee SDK, and built review screens in the company's admin platform and the review API on its Python pipeline platform. Below is a piece of the engine answering you right now. The Code page explains how the matching works." },
         { keys: ['global content studio', 'content studio', 'gcs', 'the studio', 'studio', 'margin', 'federal reserve', 'content team', 'localization', 'localiz', 'translation', 'translations', 'translate', 'i18n', 'l10n'],
           not: ['broke', 'broken', 'went wrong', 'failed', 'failure', 'fix', 'tradeoff', 'trade-off', 'architecture', 'differently', 'lesson'],
-          text: "Global Content Studio is the AI content and localization studio Bri started on her own. She built the first version (493 of its 524 commits) and reached launch QA four weeks after the first commit. It's TypeScript and Lit, with a Cloudflare Worker in front of the Anthropic API and Azure Blob Storage. Inside runs Atlas, an 8-step pipeline with a suitability gate, a separate verify pass, and human review before anything publishes.\n\nAs of September 2026 it holds 8,118 localized variants across 28 locales, 25 of them with published or approved content. One four-day run localized 3,512 pieces and brought ten locales live.",
+          text: "Bri designed and built the first version of **Global Content Studio** with Claude Code. Her prototype helped start an international rollout. The company hired 35 international coaches and localizers. Bri refined the eight-stage pipeline and integrated it into the CMS. By December 2026 content was localized for 75 countries, with some launches pending.",
           href: '/work/global-content-studio/', title: 'Global Content Studio', label: 'Open the case study →' },
         { keys: ['use aimee', 'uses aimee', 'aimee users', 'people use', 'how many users', 'how many people', 'actually use', 'active users', 'usage', 'adoption', 'daily active', 'monthly active', 'is aimee live', 'aimee live', 'in production', 'deployed', 'rolled out'],
           not: ['size team', 'size teams', 'how big', 'team size', 'studio', 'locale', 'variants'],
-          text: "Aimee is available to the 1M+ employees of the companies Financial Finesse serves, who are all eligible for her. The portfolio doesn't list active-user numbers, so ask Bri for those.\n\nWhat's documented: engineering built the Aimee SDK in React and A2UI from Bri's coded prototypes and spec, and she merged the design-token layer and four components into that production repo herself (July to August 2026). Ask her which surfaces are live to users today.",
+          text: "The portfolio has no active-user numbers or breakdown of which surfaces are live. Financial Finesse’s employer customers have 1M+ employees in total. That figure describes the employers’ size. Bri merged the design tokens and four components into Aimee’s production SDK in July and August 2026.",
           href: '/work/aimee/', title: 'Aimee AI Coach', label: 'Open the case study →' },
         { keys: ['aimee', 'coach', 'conversational', 'three surfaces', '3 surfaces', 'microsoft teams', 'widget', 'sdk'],
           not: ['size team', 'size teams', 'how big', 'team size'],
@@ -1061,16 +1093,16 @@ function retrieve(query) {
           text: "The Financial Finesse B2C App is a consumer money app prototype. Aimee, the AI coach, learns how you think about money, prepares the next move, and waits for your yes: nothing moves without your OK. Bri designed and built the whole prototype herself. She had it working two days after the CEO shared her vision, and built the version shown in four days in October 2026, with 376 tests, in React and TypeScript, plus a Cloudflare Worker that connects Aimee to the Claude API. The personas come from years of real conversations between Financial Finesse coaches and members. Leadership loved it, and the company is building the product in this design: Bri keeps adding features to her prototype while an AI engineer builds the production app on Financial Finesse's systems and Aimee.",
           href: '/work/finesse-app/', title: 'Financial Finesse B2C App', label: 'Open the case study →' },
         { keys: ['measured', 'measurement', '200 engagement', '200 percent', 'engagement increase', 'engagement number', 'engagement metric', 'engagement figure', 'engagement defined', 'define engagement', 'what counts as engagement', '12m', '12 million', 'revenue figure', 'revenue number', 'attributed', 'attribution', 'baseline', 'methodology', 'how do they know'],
-          text: "The portfolio does not document how the Hub's engagement figure was measured, or what the $12M covers and over what period. Both numbers come from Financial Finesse's internal reporting after the 2024 redesign Bri led. Ask Bri and she'll walk you through the source and the definitions. Global Content Studio is the project with fully documented numbers, read from a live index.",
+          text: "The portfolio does not document how engagement was defined or establish revenue attribution. I can verify that Bri led the Hub redesign, ran five rounds of testing with 48 participants and launched with engineering by the January 1 deadline.",
           href: '/work/hub/', title: 'Financial Finesse Hub', label: 'Open the Hub case study →' },
         { keys: ['hub', 'financial finesse hub', 'wellness platform', 'redesign', 'onboarding'],
-          text: "The Financial Finesse Hub is Financial Finesse's member platform, and Bri led its 2024 redesign. The old design was dated and had no AI. She took another designer's one-page concept, kept its three columns, and built it out for the Hub's features and members' goals in two and a half weeks. She worked with dev to get a build ready for testing in a month and a half, ran five rounds of UserTesting herself with 48 people, and changed the design in the same sprints. They launched by the January 1 deadline, and internal reporting credited the redesign with a 200% rise in engagement. Global Content Studio is now taking its content to other countries.",
+          text: "Bri led the 2024 redesign of Financial Finesse’s member platform. She took another designer’s one-page concept, kept the three-column structure and designed the full experience in two and a half weeks. She ran five rounds of UserTesting with 48 people and worked with developers to launch by January 1. Aimee was a later addition.",
           href: '/work/hub/', title: 'Financial Finesse Hub', label: 'Open the case study →' },
         { keys: ['smart benefits', 'open enrollment', 'enrollment', 'recordkeeper', 'embed mode'],
           not: ['relocat', 'start date', 'when can she', 'notice period'],
           text: "Smart Benefits is an AI-powered open-enrollment experience Bri designed, with three white-label embed modes. It's part of her work history, but the site has no case study for it." },
         { keys: ['impact', 'results', 'metrics', 'numbers', 'revenue', 'engagement', 'outcomes', 'roi', 'users', 'user base', 'scale', 'at scale', 'reach'],
-          text: "The numbers with a source: Global Content Studio, whose first version she built herself, held 8,118 localized variants across 28 locales in its index (September 2026). 3,512 of them came from one four-day run, and the code had 221 tests. Her production code is merged into three company repos.\n\nInternal reporting credited the Hub redesign she led with a 200% rise in engagement. The platform is available to the 1M+ employees of the companies Financial Finesse serves." },
+          text: "Financial Finesse hired 35 international coaches and localizers and localized content for 75 countries by December 2026. Some launches are pending. One June run generated 3,512 localized variants in four days. The September 8 snapshot counted 8,118 variants across 28 locales, including drafts and work under review." },
         { not: ['ceo', 'executive', 'executives', 'founder', 'leadership'],
           keys: ['clients', 'companies', 'worked with', 'brands', 'customers', 'fortune 500', 'fortune500', 'meta', 'facebook', 'nfl', 'jpmorgan', 'jp morgan', 'chase', 'cvs', 'patagonia', 'mckinsey', 'nestle', 'nestlé', 'comcast', 'general mills'],
           text: "Financial Finesse customers she designs for include the Federal Reserve, Meta, the NFL, JPMorgan Chase, CVS Health, Patagonia, McKinsey, Nestlé, Comcast, and General Mills." },
@@ -1086,7 +1118,7 @@ function retrieve(query) {
           not: ['experience with', 'experience in', 'experience building', 'experience designing', 'typescript', 'javascript', 'react', 'accessibility', 'mobile', 'startup', 'enterprise', 'b2b', 'design system', 'research', 'ai experience'],
           text: "About ten years in product design. She's been designing since 2011, mostly at Financial Finesse, where she grew from graphic design to product design to shipping the code herself." },
         { keys: ['work history', 'financial finesse', 'ff', 'current role', 'current job', 'where does she work', 'employer', 'career', 'ckc', 'history', 'before ff', 'before financial', 'previous job', 'previous role', 'prior role', 'earlier'],
-          text: "Bri has been at Financial Finesse since 2016. She moved to the AI team as Senior AI-Native Product Designer in early 2025. She was Lead Product Designer from 2017 to 2025, and Product Creative Director from 2022. She started as Sr. Graphic Designer (2016 to 2017). Earlier, she was a graphic designer at CKC Communications (2012 to 2015), doing branding and websites for 50+ companies." },
+          text: "Bri has been at Financial Finesse since 2016. She moved to the AI team as Lead AI Native Product Designer in June 2026. She was Lead Product Designer from 2017 to 2025, and concurrently Product Creative Director from 2022 to 2026. She started as Sr. Graphic Designer (2016 to 2017). Earlier, she was a graphic designer at CKC Communications (2012 to 2015), doing branding and websites for 50+ companies." },
         { keys: ['education', 'study', 'studied', 'major', 'bachelor', 'school', 'college', 'university', 'degree', 'studied', 'asu', 'chico', 'arizona state', 'graduate'],
           not: ['case study', 'case studies', 'study of', 'strongest', 'best work'],
           text: "Bri has a B.S. in Business (Marketing) from Cal State Chico, where she played soccer on a full-ride scholarship. Before Chico, she played two years of Division I soccer at Arizona State, also on a full athletic scholarship." },
@@ -1100,7 +1132,7 @@ function retrieve(query) {
           text: "Email is fastest: thebrimay@gmail.com. You can also call or text her at 209-601-0181, or find her on LinkedIn.",
           href: '/contact/', title: 'Contact', label: 'Open the contact page →' },
         { keys: ['why hire', 'should we hire', 'should i hire', 'hire her', 'hire bri', 'what makes', 'different', 'stand out', 'unique', 'strength', 'strengths', 'best at', 'superpower', 'biggest achievement', 'achievement', 'proud of', 'most proud', 'pitch', 'special', 'value'],
-          text: "She designs the product and ships the code, so nothing gets lost between the two. The proof: Global Content Studio, whose first version she built herself, held 8,118 localized variants across 28 locales on Sep 8, 2026. She merged components into the production Aimee SDK, built review screens in the company's admin platform, and built this site. For product judgment, look at the 2024 Hub redesign she led: a one-page concept to a launched, personal platform in sprints, with user testing she ran herself." },
+          text: "She can take an unassigned problem from product strategy to working software. Her Studio prototype made an international rollout feasible. She then led the design of human review, partnered with engineers on the CMS integration and changed how reruns handle approved work." },
         // ── contact details, each in its own words ──
         { keys: ['email', 'e-mail', 'email address', 'her email', 'gmail', 'mail'],
           text: "**thebrimay@gmail.com**. She also answers texts at 209-601-0181, and you can find her on LinkedIn at linkedin.com/in/brimay.",
@@ -1111,7 +1143,7 @@ function retrieve(query) {
         { keys: ['time zone', 'timezone', 'pacific', 'pst', 'pdt', 'working hours', 'what time'],
           text: "Pacific time. She lives in Pleasanton, CA, in the Bay Area, and works remotely today." },
         { keys: ['contract', 'contractor', 'contracting', 'freelance', 'freelancing', 'consulting', 'consultant', 'fractional', 'part time', 'part-time', 'gig'],
-          text: "She's looking for full-time, remote Senior AI-Native Product Designer roles. For contract or fractional work, ask her at thebrimay@gmail.com. Her earlier agency years were on staff at CKC Communications, not freelance." },
+          text: "She's looking for full-time, remote Senior and Staff Product Designer roles focused on AI. For contract or fractional work, ask her at thebrimay@gmail.com. Her earlier agency years were on staff at CKC Communications, not freelance." },
         { keys: ['references', 'reference', 'former manager', 'previous manager', 'recommendation', 'recommendations', 'vouch', 'referral'],
           text: "She'll share them on request. Email thebrimay@gmail.com and she'll connect you." },
 
@@ -1130,7 +1162,7 @@ function retrieve(query) {
           text: "She built the first version of Global Content Studio herself, from first commit to launch QA in under four weeks. She wrote 493 of the repo's 524 commits, and one engineer contributed 20. Aimee and the Hub were team products, where she owned the design and merged her own front-end code.",
           href: '/work/global-content-studio/#process', title: 'Global Content Studio', label: 'Read the process →' },
         { keys: ['locales', 'how many locales', 'how many languages', 'markets', 'countries', 'which locales', 'which languages', 'which markets'],
-          text: "28 locales in the index, and 25 of them have published or approved content (Sep 8, 2026). That's 8,118 localized variants in total, 3,512 of them from one four-day run. The count comes from the live index.",
+          text: "As of December 2026, Financial Finesse has localized content for 75 countries. Some are awaiting launch. In the earlier September 8 snapshot the library held 8,118 localized variants across 28 locales, including drafts and review items.",
           href: '/work/global-content-studio/#impact', title: 'Global Content Studio', label: 'See the numbers →' },
 
         // ── how she works, grounded in what's written down ──
@@ -1146,8 +1178,8 @@ function retrieve(query) {
         { keys: ['award', 'awards', 'recognition', 'conference', 'conferences', 'speak at', 'speaking', 'talks', 'podcast', 'press', 'featured in'],
           text: "The site doesn't list any, so I won't make one up. Ask her at thebrimay@gmail.com." },
         { keys: ['open source', 'open-source', 'side project', 'side projects', 'personal project', 'personal projects', 'passion project'],
-          text: "This site is her public project: github.com/thebrimay-wq/bri-portfolio-2. It has the engine you're talking to, plus its screening-question probe and browser audit. Her product code belongs to Financial Finesse and stays private.",
-          block: '<div class="link-row"><a class="link-btn link-btn--primary" href="https://github.com/thebrimay-wq/bri-portfolio-2" target="_blank" rel="noopener noreferrer">Open the repo ↗</a></div>' },
+          text: "This portfolio includes a working JavaScript sample from the Brix answer engine. Her employer’s repositories stay private.",
+          block: '<div class="link-row"><a class="link-btn link-btn--primary" href="/code/#engine" target="_blank" rel="noopener noreferrer">View the code ↗</a></div>' },
 
         // ── personal: answer what's on the site, deflect what isn't ──
         { keys: ['married', 'husband', 'wife', 'partner', 'spouse', 'relationship', 'dating', 'single'],
@@ -1157,7 +1189,7 @@ function retrieve(query) {
         { keys: ['how old', 'age', 'born', 'birthday', 'birth year'],
           text: "The site doesn't say. It does say she's been designing since 2011, with about ten years in product." },
         { keys: ['speak', 'speaks', 'spoken', 'fluent', 'bilingual', 'spanish', 'french', 'german', 'native language'],
-          text: "The site doesn't list the languages she speaks, so ask her. If you mean the product, Global Content Studio covers 28 locales." },
+          text: "The site doesn't list the languages she speaks, so ask her. If you mean the product, Studio has helped localize content for 75 countries, with some launches pending." },
         { keys: ['motion', 'motion design', 'animation', 'animations', 'micro-interactions', 'microinteractions', 'interaction design', 'transitions'],
           text: "Yes, with restraint. Interaction and motion are part of her product work: Framer Motion in React, and hand-built reveal and streaming animations in plain JavaScript on this site. Every animation here has a reduced-motion fallback. She uses motion to give feedback, not to decorate." },
         { keys: ['rust', 'golang', 'java', 'c++', 'c#', 'kotlin', 'docker', 'kubernetes', 'k8s', 'aws', 'gcp', 'sql', 'postgres', 'graphql', 'terraform'],
@@ -1168,10 +1200,10 @@ function retrieve(query) {
       ];
 
       const CASE_STUDIES = [
-        { featured: true, title: 'Global Content Studio', hook: 'An internal tool nobody asked for. Now it runs our content in 25 countries.', href: '/work/global-content-studio/', swatch: '#EDE6DC', thumb: '/images/gcs-card.webp', tags: ['AI Product', 'Design + Code'], impact: 'The AI content and localization studio whose first version she designed and built herself: 8,118 localized variants across 28 locales in its index (Sep 8, 2026).' },
-        { title: 'Someday', hook: 'What if you could play your life twice?', href: '/work/someday/', swatch: '#F6E9D7', thumb: '/work/someday/images/cover.jpg', tags: ['Product strategy', 'AI prototyping'], impact: 'I led design and built the game solo in one day. Try the coaching and compare two futures.' },
-        { title: 'Financial Finesse B2C App', hook: 'A muse for your money', href: '/work/finesse-app/', swatch: '#E3D8CA', thumb: '/images/finesse-card.webp', tags: ['AI Experience', 'Mobile UX'], impact: 'An AI coach that knows you, prepares the next move, and waits for your yes. Designed and built solo.' },
-        { title: 'Aimee AI Coach', hook: 'One AI coach, three places to meet her', href: '/work/aimee/', swatch: '#E2E7F0', thumb: '/images/aimee-card.webp', tags: ['AI Experience', 'Design System'], impact: 'One AI coach designed for three surfaces, with production components she merged herself.' },
+        { featured: true, title: 'Global Content Studio', hook: 'The prototype that started our international rollout', href: '/work/global-content-studio/', swatch: '#EDE6DC', thumb: '/images/gcs-card.webp', tags: ['AI Product', 'Design + Code'], impact: 'Bri built the first version. The company hired 35 coaches and localizers and localized content for 75 countries.' },
+        { title: 'Someday', hook: 'What if you could play your life twice?', href: '/work/someday/', swatch: '#F6E9D7', thumb: '/images/someday-card.jpg', tags: ['Product strategy', 'AI prototyping'], impact: 'I led design and built the game solo in one day. Try the coaching and compare two futures.' },
+        { title: 'Financial Finesse B2C App', hook: 'Would you let an AI switch your insurance?', href: '/work/finesse-app/', swatch: '#E3D8CA', thumb: '/images/finesse-card.webp', tags: ['AI Experience', 'Mobile UX'], impact: 'An AI coach that knows you, prepares the next move, and waits for your yes. Designed and built solo.' },
+        { title: 'Aimee AI Coach', hook: 'When should an AI coach bring in a person?', href: '/work/aimee/', swatch: '#E2E7F0', thumb: '/images/aimee-card.webp', tags: ['AI Experience', 'Design System'], impact: 'One AI coach designed for three surfaces, with production components she merged herself.' },
         { title: 'Financial Finesse Hub', hook: 'The Hub, rebuilt around each member', href: '/work/hub/', swatch: '#EBE8F4', thumb: '/images/hub-card.webp', tags: ['Platform Design', 'UX Strategy'], impact: 'The 2024 redesign she led, from a one-page concept to launch, with an AI that adapts to each member.' },
         { title: 'Brix — This Site', hook: 'A portfolio you can ask questions', href: '/work/brix/', swatch: '#E8E4DE', thumb: '/images/brix-card.webp', tags: ['Design Engineering', 'Solo Build'], impact: "This portfolio itself — an on-device answer engine with no backend, no API key. You're using it right now." }
       ];
@@ -1204,17 +1236,17 @@ function retrieve(query) {
           chips: ['about', 'resume', 'contact']
         }),
         about: () => ({
-          text: "Bri May is a Senior AI-Native Product Designer at Financial Finesse. She designs the product, then ships the code. She's been in product for ten years and designing since 2011, for Financial Finesse customers like Meta, the NFL, and JPMorgan Chase. This year she's been building AI products end to end in TypeScript, React, Lit, Cloudflare Workers, and the Anthropic API.",
+          text: "Bri May is a Lead AI Native Product Designer at Financial Finesse. She designs the product, then ships the code. She's been in product for ten years and designing since 2011, for Financial Finesse customers like Meta, the NFL, and JPMorgan Chase. This year she's been building AI products end to end in TypeScript, React, Lit, Cloudflare Workers, and the Anthropic API.",
           block: '<div class="link-row"><a class="link-btn link-btn--primary" href="/about/" data-panel-title="About Bri">Read the full story →</a></div>',
           chips: ['casestudies', 'resume', 'contact']
         }),
         resume: () => ({
-          text: "The short version: she's a Senior AI-Native Product Designer with ten years in product. She designs the product and ships the code in TypeScript, React, Lit, Cloudflare Workers, and the Anthropic API, with tests. Want the full version?",
+          text: "The short version: she's a Lead AI Native Product Designer with ten years in product. She designs the product and ships the code in TypeScript, React, Lit, Cloudflare Workers, and the Anthropic API, with tests. Want the full version?",
           block: '<div class="link-row"><a class="link-btn link-btn--primary" href="/resume/" data-panel-title="Résumé">View résumé →</a><a class="link-btn link-btn--secondary" href="/resume/BriMay_Resume.pdf" download>Download PDF ↓</a></div>',
           chips: ['casestudies', 'about', 'contact']
         }),
         contact: () => ({
-          text: "Bri is open to remote Senior AI-Native Product Designer roles. Email is fastest: **thebrimay@gmail.com**. You can also text her at 209-601-0181.",
+          text: "Bri is open to remote Senior and Staff Product Designer roles focused on AI. Email is fastest: **thebrimay@gmail.com**. You can also text her at 209-601-0181.",
           block: '<div class="link-row"><a class="link-btn link-btn--primary" href="mailto:thebrimay@gmail.com">Email Bri</a><a class="link-btn link-btn--secondary" href="tel:+12096010181">Call / text ↗</a><a class="link-btn link-btn--secondary" href="https://www.linkedin.com/in/brimay" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="link-btn link-btn--secondary" href="/contact/" data-panel-title="Contact">Contact page →</a></div>',
           chips: ['casestudies', 'about', 'resume']
         }),
@@ -1320,9 +1352,9 @@ function retrieve(query) {
       // The three case studies above the ask box: image, name, one line.
       // Each is a full-page link (data-navigate), not a panel preview.
       const HOME_TILES = [
-        { href: '/work/global-content-studio/', title: 'Global Content Studio', sub: 'The review tool behind our content in 25 countries. I designed and built v1.', thumb: '/images/gcs-card.webp' },
-        { href: '/work/someday/', title: 'Someday', sub: 'I turned a decade in financial wellness into a game. Designed and built solo in one day.', thumb: '/work/someday/images/cover.jpg' },
-        { href: '/work/aimee/', title: 'Aimee AI Coach', sub: 'One AI coach across three products, with a human coach a tap away.', thumb: '/images/aimee-card.webp' },
+        { href: '/work/global-content-studio/', title: 'Global Content Studio', sub: 'I built the tool that helped us localize content for 75 countries.', thumb: '/images/gcs-card.webp' },
+        { href: '/work/someday/', title: 'Someday', sub: 'I drew on a decade in financial wellness to build a game in one day.', thumb: '/images/someday-card.jpg' },
+        { href: '/work/aimee/', title: 'Aimee AI Coach', sub: 'I designed how a human coach joins an AI conversation.', thumb: '/images/aimee-card.webp' },
       ];
 
       function buildStarter() {
@@ -1338,20 +1370,7 @@ function retrieve(query) {
             `<span class="home-tile-text"><span class="home-tile-label">${esc(t.title)}</span><span class="home-tile-sub">${esc(t.sub)}</span></span>`;
           wrap.appendChild(el);
         });
-        // Phones swipe the tiles one at a time; the dots follow the swipe and jump on tap.
-        const dots = document.createElement('div');
-        dots.className = 'tile-dots';
-        dots.innerHTML = HOME_TILES.map((t, i) => `<button type="button" aria-label="Show ${esc(t.title)}" aria-current="${i === 0}"></button>`).join('');
-        const tiles = [...wrap.children], dotBtns = [...dots.children];
-        wrap.addEventListener('scroll', () => {
-          const i = Math.round(wrap.scrollLeft / (tiles[1].offsetLeft - tiles[0].offsetLeft || 1));
-          dotBtns.forEach((b, j) => b.setAttribute('aria-current', String(j === i)));
-        }, { passive: true });
-        dotBtns.forEach((b, i) => b.addEventListener('click', () =>
-          wrap.scrollTo({ left: tiles[i].offsetLeft - tiles[0].offsetLeft, behavior: reduceMotion ? 'auto' : 'smooth' })));
-        const holder = document.createElement('div');
-        holder.append(wrap, dots);
-        return holder;
+        return wrap;
       }
 
       // The three starters in the ask box's tray: the questions whose answers show her best.
@@ -1578,7 +1597,7 @@ function retrieve(query) {
         const has = arr => arr.some(x => entry.keys.includes(x));
         if (entry.href === '/work/global-content-studio/') return [{ label: 'How did she build it with AI?', q: 'how does she use ai to build' }, { label: 'What was the impact?', q: 'impact and results' }, { label: 'See Aimee next', q: 'aimee ai coach' }];
         if (entry.href === '/work/aimee/') return [{ label: 'What did she design & build?', q: 'design engineer react' }, { label: 'Its three surfaces?', q: 'aimee three surfaces widget teams' }, { label: 'See the Hub next', q: 'financial finesse hub' }];
-        if (entry.href === '/work/hub/') return [{ label: 'How was engagement measured?', q: 'how was the engagement increase measured' }, { label: 'Her AI build', q: 'global content studio' }, { label: 'See Aimee next', q: 'aimee ai coach' }];
+        if (entry.href === '/work/hub/') return [{ label: 'How did she test the Hub?', q: 'what research changed the design?' }, { label: 'Her AI build', q: 'global content studio' }, { label: 'See Aimee next', q: 'aimee ai coach' }];
         if (has(['design engineer','do you code','does she code','react'])) return [{ label: 'Show me proof', q: 'global content studio' }, { label: 'Her tech stack', q: 'skills stack' }, { label: 'Why that matters', q: 'why hire bri' }];
         if (has(['impact','results','metrics'])) return [{ label: 'Which project drove revenue?', q: 'financial finesse hub' }, { label: 'The solo AI build', q: 'global content studio' }, { label: 'Why hire her', q: 'why hire bri' }];
         if (has(['skills','tech','stack'])) return [{ label: 'Does she really code?', q: 'does she code' }, { label: 'Her AI work', q: 'ai native work' }, { label: 'See a build', q: 'global content studio' }];
@@ -1698,6 +1717,7 @@ function retrieve(query) {
       function startChat() {
         if (started) return;
         started = true;
+        chatPane.scrollTop = 0;
         chatPane.classList.remove('is-empty');
       }
       function resetChat() {
@@ -1710,7 +1730,11 @@ function retrieve(query) {
         input.value = ''; autogrow();
         scroller.scrollTop = 0;
         document.body.classList.remove('first-run');
-        input.focus({ preventScroll: true });
+        chatPane.classList.add('asking');
+        const toggle = document.querySelector('.ask-toggle');
+        toggle.setAttribute('aria-expanded','true');
+        toggle.querySelector('span').textContent = '−';
+        input.focus(); input.scrollIntoView({block:'center'});
       }
       document.getElementById('rail-newchat').addEventListener('click', resetChat);
 

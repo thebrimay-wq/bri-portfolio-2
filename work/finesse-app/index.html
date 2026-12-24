@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles/site.css?v=gallery-7" />
-  <meta name="description" content="Case study: the Financial Finesse B2C App, a consumer money app where Aimee, an AI coach, learns how you think about money, prepares the next move, and waits for your yes. Bri May designed and built the full prototype." />
+  <meta name="description" content="I designed and built a consumer prototype where Aimee can prepare a change, but only the member can authorize it. I wanted people to see the current price, the proposed price and the action they were about to take, together." />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
@@ -20,12 +20,14 @@
   <link rel="canonical" href="https://imbrimay.com/work/finesse-app/" />
   <meta property="og:title" content="Financial Finesse B2C App — Case Study | Bri May" />
   <meta name="twitter:title" content="Financial Finesse B2C App — Case Study | Bri May" />
-  <meta property="og:description" content="A muse for your money: an AI coach that knows you, prepares the next move, and waits for your yes. Designed and built by Bri May." />
-  <meta name="twitter:description" content="A muse for your money: an AI coach that knows you, prepares the next move, and waits for your yes. Designed and built by Bri May." />
+  <meta property="og:description" content="I designed and built a consumer prototype where Aimee can prepare a change, but only the member can authorize it. I wanted people to see the current price, the proposed price and the action they were about to take, together." />
+  <meta name="twitter:description" content="I designed and built a consumer prototype where Aimee can prepare a change, but only the member can authorize it. I wanted people to see the current price, the proposed price and the action they were about to take, together." />
   <script src="/scripts/embed.js"></script>
   <script>
     try { var _t = localStorage.getItem('theme'); if (_t === 'dark' || _t === 'light') document.documentElement.setAttribute('data-theme', _t); } catch (e) {}
   </script>
+  <link rel="stylesheet" href="/styles/decisions.css">
+  <script defer src="/scripts/decisions.js"></script>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -46,8 +48,8 @@
     <section class="hero">
       <div class="wrap">
         <p class="hero-meta fade-up"><span>Case study</span><span>Financial Finesse</span><span>2026</span><span>Design and prototype, solo</span></p>
-        <h1 class="fade-up" style="transition-delay:50ms">A muse for your money.</h1>
-        <p class="hero-lead fade-up" style="transition-delay:90ms">The Financial Finesse B2C App is a money app where Aimee, our AI coach, learns how you think about money, gets the next move ready, and waits for your yes. I designed and built the whole prototype, and I'm shaping the agent with our AI engineers.</p>
+        <h1 class="fade-up" style="transition-delay:50ms">Would you let an AI switch your insurance?</h1>
+        <p class="hero-lead fade-up" style="transition-delay:90ms">I designed and built a consumer prototype where Aimee can prepare a change, but only the member can authorize it. I wanted people to see the current price, the proposed price and the action they were about to take, together.</p>
 
         <div class="hero-facts hero-facts--three fade-up" style="transition-delay:130ms">
           <div class="hero-fact"><div class="hero-fact-val">Solo</div><div class="hero-fact-label">Product design, UX, and the prototype in code</div></div>
@@ -55,6 +57,7 @@
           <div class="hero-fact"><div class="hero-fact-val">4 days</div><div class="hero-fact-label">To build this version</div></div>
         </div>
 
+        <div class="product-demo" data-consent></div>
         <div class="sky fade-up" style="transition-delay:170ms">
           <div class="phones">
             <figure class="phone"><img src="/images/Finesse App Case Study/aimee-visa.webp" alt="Aimee's chat: she notes Dana has paid $610 off her Visa in six weeks and offers a card to send $310 more, showing the balance now and after, with Send and Not now buttons and the line Nothing moves without your OK" width="780" height="1688"></figure>
@@ -67,10 +70,7 @@
 
     <div class="wrap">
 
-      <figure class="quote fade-up">
-        <blockquote><p>“WOW, just wow. I love how well we work together— you took the spirit and made it better than I could have envisioned!”</p></blockquote>
-        <figcaption>Our CEO, after I turned her vision into a working prototype in two days</figcaption>
-      </figure>
+
 
       <!-- 01 · AT A GLANCE -->
       <section class="section" id="glance">
@@ -93,7 +93,7 @@
       <section class="section" id="rules">
         <div class="section-head fade-up">
           <div><span class="section-n">02 · The brief I wrote</span><h2>Two rules for every screen</h2></div>
-          <p class="section-lead">Lots of apps already set goals. I made the bet on knowing the person, and on making the next move obvious.</p>
+          <p class="section-lead">I drew on personas from our coaches’ conversations with members. I dropped an early idea of showing two money types side by side. Comparing who you are with who you should be felt like a grade. I kept one strength and one action the member could choose.</p>
         </div>
         <div class="rules fade-up">
           <div class="rule"><p class="rule-text">"This knows me."</p><p>The first headline on Today is always about you: your money type, your goals, your week. Never about the app.</p></div>

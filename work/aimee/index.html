@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles/site.css?v=gallery-7" />
-  <meta name="description" content="Case study: Aimee AI Coach, one design system for three surfaces (the Hub, an embeddable widget, Microsoft Teams). Bri May designed the front end, coded the prototypes and component library, and merged the token layer and four components into the production SDK. Trust states, failure states, and what collaboration changed." />
+  <meta name="description" content="I designed a handoff that keeps the member in the same conversation. A banner introduces the human coach by name and credential, so the member can see who is answering and keep their plan in view." />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
@@ -20,9 +20,11 @@
   <link rel="canonical" href="https://imbrimay.com/work/aimee/" />
   <meta property="og:title" content="Aimee AI Coach — Case Study | Bri May" />
   <meta name="twitter:title" content="Aimee AI Coach — Case Study | Bri May" />
-  <meta property="og:description" content="One AI coach designed for three surfaces: the Hub, an embeddable client widget, and Microsoft Teams. Coded prototypes, a component library, and production components by Bri May." />
-  <meta name="twitter:description" content="One AI coach designed for three surfaces: the Hub, an embeddable client widget, and Microsoft Teams. Coded prototypes, a component library, and production components by Bri May." />
+  <meta property="og:description" content="I designed a handoff that keeps the member in the same conversation. A banner introduces the human coach by name and credential, so the member can see who is answering and keep their plan in view." />
+  <meta name="twitter:description" content="I designed a handoff that keeps the member in the same conversation. A banner introduces the human coach by name and credential, so the member can see who is answering and keep their plan in view." />
   <script src="/scripts/embed.js"></script>
+  <link rel="stylesheet" href="/styles/decisions.css">
+  <script defer src="/scripts/decisions.js"></script>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -42,8 +44,8 @@
     <section class="hero">
       <div class="wrap">
         <p class="hero-meta fade-up"><span>Case study</span><span>Financial Finesse</span><span>2026</span><span>Design, prototypes, production components</span></p>
-        <h1 class="fade-up" style="transition-delay:50ms">One AI coach, three places to meet her.</h1>
-        <p class="hero-lead fade-up" style="transition-delay:90ms">Aimee is Financial Finesse's AI financial coach. I designed her front end and coded the prototypes and component library engineering built from. Then I merged the token layer and four components into the production SDK myself.</p>
+        <h1 class="fade-up" style="transition-delay:50ms">When should an AI coach bring in a person?</h1>
+        <p class="hero-lead fade-up" style="transition-delay:90ms">I designed a handoff that keeps the member in the same conversation. A banner introduces the human coach by name and credential, so the member can see who is answering and keep their plan in view.</p>
 
         <div class="hero-facts hero-facts--three fade-up" style="transition-delay:130ms">
           <div class="hero-fact"><div class="hero-fact-val">3</div><div class="hero-fact-label">Surfaces: Hub, client sites, Teams</div></div>
@@ -51,6 +53,7 @@
           <div class="hero-fact"><div class="hero-fact-val">4</div><div class="hero-fact-label">Components I merged into the SDK</div></div>
         </div>
 
+        <div class="product-demo" data-coach></div>
         <div class="sky fade-up" style="transition-delay:170ms">
           <div class="phones">
             <figure class="phone"><img src="/images/aimee-milestones.webp" alt="Aimee on mobile: a wellness-milestones card listing the steps a member has checked off" width="834" height="1824"></figure>
@@ -143,7 +146,7 @@
 
       <section class="section" id="process">
         <div class="section-head fade-up">
-          <div><span class="section-n">06 · How I worked</span><h2>I designed it in code, then shipped it myself</h2></div>
+          <div><span class="section-n">06 · How I worked</span><h2>I prototyped the experience and contributed production code</h2></div>
         </div>
         <div class="rows fade-up">
           <div class="row"><h3>Prototypes, not mockups</h3><p>Real HTML, CSS, and JavaScript with live streaming and state, so flows could be felt before production code.</p></div>
@@ -156,7 +159,7 @@
       <section class="section" id="impact">
         <div class="section-head fade-up">
           <div><span class="section-n">07 · What shipped</span><h2>One coach, built into the production SDK</h2></div>
-          <p class="section-lead">One documented component library, public on this site, and the production components I merged myself. Available to the 1M+ employees of the companies Financial Finesse serves.</p>
+          <p class="section-lead">Engineering built the SDK from my prototypes and spec. In July and August 2026 I merged the design tokens and four components into the production SDK. The three designs above illustrate the intended experience on each surface.</p>
         </div>
       </section>
     </div>
